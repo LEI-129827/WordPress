@@ -44,5 +44,5 @@ curricular de Engenharia de Software.
 
 - Docker
 
-\- Docker Compose
+- Docker Compose
 
