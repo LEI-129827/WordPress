@@ -1,8 +1,8 @@
-\# WordPress
+# WordPress
 
 
 
-\## Projeto
+## Projeto
 
 Site pessoal desenvolvido no âmbito da unidade
 
@@ -10,39 +10,39 @@ curricular de Engenharia de Software.
 
 
 
-\## Acessos ao WordPress
+## Acessos ao WordPress
 
 
 
-\- URL: http://localhost
+- URL: http://localhost
 
-\- Porta: 80
+- Porta: 80
 
-\- Utilizador: miguel
+- Utilizador: miguel
 
-\- Password: PassWord-LEI-129827
-
-
-
-\## phpMyAdmin
+- Password: PassWord-LEI-129827
 
 
 
-\- URL: http://localhost:8081/
-
-\- Porta: 8081
+## phpMyAdmin
 
 
 
-\## Tecnologias utilizadas
+- URL: http://localhost:8081/
 
-\- WordPress
+- Porta: 8081
 
-\- MySQL
 
-\- phpMyAdmin
 
-\- Docker
+## Tecnologias utilizadas
+
+- WordPress
+
+- MySQL
+
+- phpMyAdmin
+
+- Docker
 
 \- Docker Compose
 
